@@ -27,7 +27,7 @@ The assist totals differ considerably between sources. **Allsvenskan officially 
 
 Sirius had never previously finished higher than seventh in the top flight. They led the table for much of the campaign but came under pressure from Hammarby in the final weeks. A 1-0 win away to IFK Göteborg on 29 November, combined with Hammarby's defeat at Västerås, secured the championship by three points.
 
-Bjerkebo remained an important attacking outlet throughout the season, including after fellow goalscorer Robbie Ure left for Sevilla in August. SkyrScout also [reported interest from PSV Eindhoven and Sevilla](/updates/2026-08-30-isak-bjerkebo-psv-sevilla-interest/) towards the end of the summer transfer window, but Bjerkebo stayed to help Sirius complete their remarkable title run.
+Bjerkebo remained an important attacking outlet throughout the season, including after fellow goalscorer Robbie Ure left for Sevilla in August. SkyrScout also reported interest from PSV Eindhoven and Sevilla towards the end of the summer transfer window, but Bjerkebo stayed to help Sirius complete their remarkable title run.
 
 **Scouty Pippen first featured Bjerkebo on SkyrScout on 6 December 2024**, while he was playing for Varbergs BoIS in Superettan. His video scouting profile highlighted his pace, intelligent movement without the ball, well-timed runs and composed finishing. Two years later, Bjerkebo is a Swedish champion after the best goalscoring season of his top-flight career.
 
