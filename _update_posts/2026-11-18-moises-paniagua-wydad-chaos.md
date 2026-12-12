@@ -20,6 +20,10 @@ sources:
     url: "https://www.vision360.bo/noticias/2026/10/22/73693-cuerpo-tecnico-de-la-verde-preocupado-por-la-falta-de-ritmo-de-varios-jugadores-que-militan-en-el-exterior"
   - name: "Sky Sports"
     url: "https://www.skysports.com/football/ecuador-vs-bolivia/teams/578902"
+  - name: "Le Site Info"
+    url: "https://www.lesiteinfo.com/sport/688093-mercato-le-wydad-autorise-a-recruter-cet-hiver.html"
+  - name: "DIEZ (Silvio Fontana interview, 29:26)"
+    url: "https://www.dailymotion.com/video/xc1qta6?start=1766"
 published_at: 2026-11-18 09:45:00 +0100
 ---
 
@@ -78,6 +82,12 @@ Paniagua is still only 19. His career is certainly not ruined.
 But a major young talent spending month after month away from competitive club football because of a dispute he did not create is not harmless either.
 
 For the sake of the player, something needs to change.
+
+## Update: 12 December 2026
+
+Moroccan outlet Le Site Info reported on 2 December that FIFA lifted Wydad's ban on registering new players after the club paid Always Ready what it owed for Paniagua's loan. The outlet said payments related to a permanent transfer were still outstanding.
+
+Paniagua's representative Silvio Fontana told DIEZ that his camp has proposed ending the agreement with Wydad by mutual consent. Under the proposal, Paniagua's registration would return to Always Ready so they could look for another club. Fontana stressed that this does not mean Paniagua would return to play in Bolivia. There is no public confirmation that Wydad has accepted the proposal.
 
 <a class="report-button" href="/players/moises-paniagua/">
     Watch scouting video and view the full profile
