@@ -19,7 +19,7 @@ Greek outlet Gazzetta reported on 14 December that the three clubs are said to b
 
 Effaghe has scored **13 goals and provided one assist in 14 Cypriot league matches** this season. His latest contribution came on 13 December, when he scored twice in Aris' 2-1 comeback win over city rivals Apollon Limassol. He leads the league's scoring chart.
 
-SkyrScout published **Scouty Pippen's video scouting profile** of Effaghe in January 2025, during his time with Gomel in Belarus. The assessment highlighted his pace, physical strength, finishing and exceptional ability in the air, while identifying the step up in competition as an important test. His continued goalscoring in Cyprus makes that early assessment particularly interesting. AfricaFoot also embedded the SkyrScout video in its original report on PAOK's interest.
+SkyrScout published **Scouty Pippen's video scouting profile** of Effaghe in January 2025, during his time with Gomel in Belarus. The assessment highlighted his pace, physical strength, finishing and exceptional ability in the air, while identifying the step up in competition as an important test. His continued goalscoring in Cyprus makes that early assessment particularly interesting.
 
 <a class="report-button" href="/players/rody-junior-effaghe/">
     Watch Scouty Pippen's video scouting profile
