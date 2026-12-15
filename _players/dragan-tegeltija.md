@@ -14,7 +14,7 @@ position: "Right Back"
 nationalities:
   - Serbia
 birth_date: "2006-03-19"
-height_cm: 177
+height_cm: 179
 dominant_foot: "Both"
 two_footed_ability: "Genuine"
 
@@ -44,11 +44,11 @@ report: |
 
   Dragan Tegeltija is a 20-year-old Serbian fullback/wingback currently playing for FK TSC Bačka Topola in the Serbian second tier, the Prva Liga. He is a highly versatile player who is comfortable operating on either flank, both as a wingback and as a conventional fullback.
 
-  Standing at 177 cm, Tegeltija combines very good pace and acceleration with excellent close control and strong dribbling ability. What really makes him stand out, however, is the combination of these qualities with his genuine two-footedness and outstanding crossing ability with either foot. That gives him several ways to beat his opponent and deliver quality into the box, regardless of which side he plays on.
+  Standing at 179 cm, Tegeltija combines very good pace and acceleration with excellent close control and strong dribbling ability. What really makes him stand out, however, is the combination of these qualities with his genuine two-footedness and outstanding crossing ability with either foot. That gives him several ways to beat his opponent and deliver quality into the box, regardless of which side he plays on.
 
   Whether deployed as a wingback or fullback, Tegeltija is an attack-minded player who looks to make things happen going forward. He contributes effectively to the build-up with good passing range and accuracy, but his greatest strength is arguably his ability to create chances from wide areas. He can deliver dangerous crosses from deeper positions, take on his direct opponent and reach the byline, or cut inside before picking out a teammate with a cross or cutback. His ability to use either foot makes him particularly difficult to defend against, as opponents cannot simply show him onto his weaker side. He regularly puts defenders under pressure and creates dangerous situations in the final third, which has also translated into a decent number of assists this season.
 
-  Defensively, Tegeltija reads the game well and shows good anticipation, regularly stepping in to intercept passes. He competes strongly in ground duels and has the stamina and work rate to contribute at both ends of the pitch throughout the full 90 minutes. Despite standing at 177 cm, he also competes well in aerial duels.
+  Defensively, Tegeltija reads the game well and shows good anticipation, regularly stepping in to intercept passes. He competes strongly in ground duels and has the stamina and work rate to contribute at both ends of the pitch throughout the full 90 minutes. Despite standing at 179 cm, he also competes well in aerial duels.
 
   Areas for improvement
 
