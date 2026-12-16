@@ -82,7 +82,9 @@ Hva skal vi ta med oss fra «The Seven Players of Christmas»? Hvem fortjener ti
 
 Men vi lovte jo en liten julegave til slutt? Mine damer og herrer, årets julegave er ... Denis Zotov!
 
-## Årets julegave: Denis Zotov – [Video](https://www.youtube.com/watch?v=tix7zPjOoLE)
+## Årets julegave
+
+### Denis Zotov – [Video](https://www.youtube.com/watch?v=tix7zPjOoLE)
 
 {% include podcast-player-card.html slug="denis-zotov" %}
 
