@@ -1,21 +1,8 @@
 {
   "_meta": {
     "status": "ok",
-    "updated_utc": "2026-12-15T12:05:11Z",
+    "updated_utc": "2026-12-16T14:35:09Z",
     "source": "YouTube Data API"
   },
-  "videos": {
-    "-G_gSMsgICo": {
-      "status": "upcoming",
-      "scheduled_start": "2026-12-16T11:00:00Z",
-      "title": "Dragan Tegeltija (2006) – FK TSC | Prva liga Srbije, Serbia (2nd Tier)",
-      "profiles": [
-        {
-          "player_slug": "dragan-tegeltija",
-          "kind": "main",
-          "main_video_id": "-G_gSMsgICo"
-        }
-      ]
-    }
-  }
+  "videos": {}
 }
