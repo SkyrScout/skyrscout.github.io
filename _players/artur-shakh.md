@@ -77,6 +77,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/artur-shakh/profil/spieler/1052373"
 sofascore: "https://www.sofascore.com/no/football/player/artur-shakh/1648489#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "1:53:14"
 ---

@@ -94,6 +94,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/richardson-kwaku-denzell/profil/spieler/1161270"
 sofascore: "https://www.sofascore.com/football/player/richardson-kwaku-denzell/1587552#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "1:08:14"
 ---

@@ -93,6 +93,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/botche-cande/profil/spieler/1187458"
 sofascore: "https://www.sofascore.com/football/player/botche-cande/2059308#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "1:17:33"
 ---

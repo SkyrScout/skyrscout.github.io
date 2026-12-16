@@ -77,6 +77,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/moussa-sambe/profil/spieler/1450428"
 sofascore: "https://www.sofascore.com/football/player/moussa-sambe/2239123#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "1:27:30"
 ---

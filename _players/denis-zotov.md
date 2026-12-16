@@ -91,6 +91,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/denis-zotov/profil/spieler/1388724"
 sofascore: "https://www.sofascore.com/football/player/denis-zotov/2279665#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "2:26:04"
 ---

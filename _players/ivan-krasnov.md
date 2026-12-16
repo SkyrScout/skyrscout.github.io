@@ -85,6 +85,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/ivan-krasnov/profil/spieler/1247820"
 sofascore: "https://www.sofascore.com/football/player/ivan-krasnov/2056748#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "1:42:30"
 ---

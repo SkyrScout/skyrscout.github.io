@@ -87,6 +87,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/juan-palacios/profil/spieler/1119754"
 sofascore: "https://www.sofascore.com/football/player/juan-sebastian-palacios/1482345#tab:season"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "2:02:33"
 ---

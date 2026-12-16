@@ -89,6 +89,6 @@ report: |
 transfermarkt: "https://www.transfermarkt.com/andrews-appiah/profil/spieler/1072221"
 sofascore: "https://www.sofascore.com/football/player/andrews-appiah/1457596"
 
-podcast: ""
-podcast_timestamp: ""
+podcast: "https://open.spotify.com/episode/49PQWw8UHATGzVy6eoUW1T"
+podcast_timestamp: "2:13:29"
 ---
