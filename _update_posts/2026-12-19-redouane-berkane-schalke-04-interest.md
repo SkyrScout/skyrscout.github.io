@@ -20,3 +20,7 @@ Citing **elraijesports**, Dzair Football reports that Schalke are taking a close
 In May, **La Gazette du Fennec** reported that Schalke were considering the Al-Wakrah striker as a potential replacement for Edin Džeko. Three days later, Berkane’s agent said there were no talks with any German club at the time.
 
 **Scouty Pippen** profiled Berkane for SkyrScout on 22 June 2025, while he was still at JS Kabylie. The report highlights the 193 cm striker’s composure on the ball and his ability to attack crosses, particularly in the air.
+
+<a class="report-button" href="/players/redouane-berkane/">
+    Watch Scouty Pippen's video scouting profile
+</a>
