@@ -1,6 +1,6 @@
 ---
 layout: player
-published: false
+published: true
 
 title: "Timofey Simanenka (2006) – FC Gomel | Vysshaya Liga, Belarus"
 youtube: "https://youtu.be/0Hi0Skis_EI"
