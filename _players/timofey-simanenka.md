@@ -34,6 +34,9 @@ summary: |
   🔝 A mobile goalscorer with the profile to attract interest beyond Belarus
 
 report: |
+
+Timofey Simanenka | 20-year-old Centre-Forward | Belarus
+
   Timofey Simanenka is a mobile centre-forward with good pace, strong movement behind the defensive line and sharp penalty-area instincts. He regularly threatens the space in behind, timing his runs well and using curved movement to create separation from defenders before attacking the penalty area.
 
   Inside the box, he shows clear poacher instincts. Simanenka is alert to rebounds and second balls, makes intelligent movements towards the far post and consistently finds ways to get free for finishes. He is also good at arriving behind the initial aerial duel, allowing him to attack the second ball or appear unmarked deeper inside the penalty area.
