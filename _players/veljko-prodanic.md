@@ -6,8 +6,8 @@ title: "Veljko Prodanic (2007) – FK Voždovac | Prva liga Srbije, Serbia (2nd 
 youtube: "https://www.youtube.com/watch?v=whsuwI25foQ"
 
 report_by: "Scout Pilgrim"
-report_date: "29.12.2026"
-site_added: "29.12.2026"
+report_date: "30.12.2026"
+site_added: "30.12.2026"
 
 position: "Left Back"
 
