@@ -19,3 +19,5 @@ published_at: 2026-12-30 17:17:00 +0100
 <a class="report-button" href="/players/josue-cuero/">
     Watch Scout Pilgrim's video scouting profile
 </a>
+
+<p><a class="report-button" href="/updates/2026-12-26-rafael-monti-deportivo-cuenca/">Read our update on Rafael Monti</a></p>
