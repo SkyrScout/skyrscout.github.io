@@ -1,21 +1,8 @@
 {
   "_meta": {
     "status": "ok",
-    "updated_utc": "2026-12-29T13:44:45Z",
+    "updated_utc": "2026-12-30T16:15:16Z",
     "source": "YouTube Data API"
   },
-  "videos": {
-    "whsuwI25foQ": {
-      "status": "upcoming",
-      "scheduled_start": "2026-12-30T11:00:00Z",
-      "title": "Veljko Prodanic (2007) – FK Voždovac | Prva liga Srbije, Serbia (2nd Tier)",
-      "profiles": [
-        {
-          "player_slug": "veljko-prodanic",
-          "kind": "main",
-          "main_video_id": "whsuwI25foQ"
-        }
-      ]
-    }
-  }
+  "videos": {}
 }
