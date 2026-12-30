@@ -5,6 +5,26 @@ description: "Scoutland Yard is the SkyrScout control room, featuring the latest
 ---
 
 <style>
+    /* Let the last headline clear the phone screen before restarting. */
+    @media (max-width: 760px) {
+        .yard-marquee-mobile .yard-marquee-items {
+            animation-name: yard-marquee-mobile-scroll;
+            animation-duration: var(--yard-duration);
+            animation-delay: var(--yard-offset);
+        }
+
+        .yard-marquee-mobile .yard-marquee-item {
+            flex: none;
+            min-width: 0;
+            white-space: nowrap;
+        }
+
+        @keyframes yard-marquee-mobile-scroll {
+            from { transform: translateX(var(--yard-entry)); }
+            to   { transform: translateX(-100%); }
+        }
+    }
+
     /* Homepage Shorts: keep the complete title and its emoji visible.
        Removing the 3D text layer also avoids emoji disappearing in some
        Chromium/Windows compositing combinations. */
@@ -878,8 +898,49 @@ description: "Scoutland Yard is the SkyrScout control room, featuring the latest
         }
 const marqueeItems = document.querySelector(".yard-marquee-items");
 
-if (marqueeItems) {
-    marqueeItems.innerHTML += marqueeItems.innerHTML;
+if (marqueeItems && marqueeItems.children.length) {
+    const frame = marqueeItems.closest(".yard-marquee");
+    const mobile = window.matchMedia("(max-width: 760px)");
+    const copies = Array.from(marqueeItems.children).map(item => {
+        const copy = item.cloneNode(true);
+        copy.setAttribute("aria-hidden", "true");
+        copy.tabIndex = -1;
+        return copy;
+    });
+
+    function setMarqueeMode() {
+        copies.forEach(copy => {
+            if (mobile.matches) copy.remove();
+            else marqueeItems.appendChild(copy);
+        });
+        frame.classList.toggle("yard-marquee-mobile", mobile.matches);
+        measureMarquee();
+    }
+
+    function measureMarquee() {
+        if (!mobile.matches) return;
+        const width = frame.clientWidth;
+        const distance = marqueeItems.getBoundingClientRect().width;
+        if (!width || !distance) return;
+
+        // Start with the first headline in view. Loop only when the last
+        // one has left the screen and the next one is at the right edge.
+        const speed = 50;
+        marqueeItems.style.setProperty("--yard-entry", width + "px");
+        marqueeItems.style.setProperty("--yard-duration", (distance + width) / speed + "s");
+        marqueeItems.style.setProperty("--yard-offset", -width / speed + "s");
+    }
+
+    setMarqueeMode();
+    if (mobile.addEventListener) mobile.addEventListener("change", setMarqueeMode);
+    else mobile.addListener(setMarqueeMode);
+    if (window.ResizeObserver) {
+        const observer = new ResizeObserver(measureMarquee);
+        observer.observe(frame);
+        observer.observe(marqueeItems);
+    } else {
+        window.addEventListener("resize", measureMarquee);
+    }
 }
         sortLatestReports();
         sortLatestShorts();
