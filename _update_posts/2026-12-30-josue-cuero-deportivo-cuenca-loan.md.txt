@@ -1,0 +1,21 @@
+---
+title: "Josué Cuero reportedly set to join Deportivo Cuenca on loan"
+player: "josue-cuero"
+player_name: "Josué Cuero"
+sources:
+  - name: "El Mercurio – Deportivo Cuenca's prospective signings (30 December 2026)"
+    url: "https://elmercurio.com.ec/deportes/2026/12/30/deportivo-cuenca-guillermo-rodriguez/"
+  - name: "El Mercurio – Deportivo Cuenca's squad plans and Rafael Monti (28 December 2026)"
+    url: "https://elmercurio.com.ec/deportes/2026/12/28/lucas-mancinelli-deportivo-cuenca-ecuador/"
+published_at: 2026-12-30 17:17:00 +0100
+---
+
+<p>According to Ecuadorian newspaper El Mercurio, <strong>Josué Cuero</strong> is set to join Deportivo Cuenca from LDU Quito on a <strong>one-year loan with an option to buy</strong>. The move has yet to be officially announced by either club.</p>
+
+<p>Scout Pilgrim made his video scouting profile of the 25-year-old Ecuadorian right-back in March 2025, when Cuero was playing for Delfín SC. He highlighted Cuero's pace, physical strength, ability to carry the ball forward at speed and dangerous delivery from wide areas.</p>
+
+<p>Cuero was also featured in the second part of our <em>Scout America</em> podcast series. Deportivo Cuenca have been linked with Argentine striker Rafael Monti, who was featured by Bon Scout in the third part of the same series. If both moves materialise, the two SkyrScout profiles will become teammates.</p>
+
+<a class="report-button" href="/players/josue-cuero/">
+    Watch Scout Pilgrim's video scouting profile
+</a>
