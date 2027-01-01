@@ -18,10 +18,8 @@ When Scout Pilgrim profiled Karimov at Bunyodkor in February 2025, it was his vi
 
 At Sogdiana, Karimov made 23 Super League appearances in 2026 and earned a place in the league’s **Young Team of the Season**. His 29 key passes put him joint top among the nominees.
 
-### Related
-
-[Read our December update on Karimov’s selection](/updates/2026-12-26-ollobergan-karimov-uzbekistan-super-league-young-team-of-the-season/)
-
 <a class="report-button" href="/players/ollobergan-karimov/">
     View Ollobergan Karimov's scouting profile
 </a>
+
+<p><a class="report-button" href="/updates/2026-12-26-ollobergan-karimov-uzbekistan-super-league-young-team-of-the-season/">Read our December update on Karimov’s selection</a></p>
