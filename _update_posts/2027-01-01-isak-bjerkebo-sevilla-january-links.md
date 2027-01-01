@@ -1,8 +1,12 @@
 ---
-title: "Isak Bjerkebo back in the headlines as Sevilla links resurface"
+title: "Sevilla reopen talks with Isak Bjerkebo, reports Joel Méndez"
 player: "isak-bjerkebo"
 player_name: "Isak Bjerkebo"
 sources:
+  - name: "Joel Méndez – original post on X (1 January 2027)"
+    url: "https://x.com/diario_men40607/status/2139014308591702354"
+  - name: "Fotbolltransfers – reports from Joel Méndez and Christian Vaquero (1 January 2027)"
+    url: "https://fotbolltransfers.com/nyheter/uppgifter-sevilla-forhandlar-om-isak-bjerkebo/226028"
   - name: "Estadio Deportivo – Álvaro Palomo on Sevilla’s January plans (30 November 2026)"
     url: "https://www.estadiodeportivo.com/futbol/sevilla-fc/bjerkebo-extremo-tanteado-por-el-sevilla-dispara-su-precio-como-flamante-campeon-junto-a-robbie-ure-20261130-551668.html"
   - name: "Fotbollskanalen – Bjerkebo on his conversation with Robbie Ure"
@@ -18,15 +22,17 @@ sources:
 published_at: 2027-01-01 19:20:00 +0100
 ---
 
-When Sevilla came calling last summer, **Isak Bjerkebo** had someone in Spain he could ring. His former IK Sirius teammate, Robbie Ure, had just made the move himself. Bjerkebo told Fotbollskanalen the two had spoken about Sevilla’s interest.
+**Sevilla have reopened talks with Isak Bjerkebo**, according to Spanish journalist Joel Méndez. He reports that both sides are keen to reach an agreement after a move came close last summer.
 
-The Swedish winger stayed in Uppsala and helped Sirius win their first Allsvenskan title. He started all 30 league games, scoring **15 goals** and providing **11 assists** according to Allsvenskan’s official figures.
+Fotbolltransfers also cites Christian Vaquero as saying the 23-year-old winger is ready to join Sevilla and the club plans to offer IK Sirius a **loan with an option to buy** in the coming days.
 
-Could the pair reunite in January? On 30 November, Álvaro Palomo reported in Estadio Deportivo that Bjerkebo remained on Sevilla’s shortlist. A long-term injury to Alfon had left the club looking at options out wide, with any signing dependent on room under the salary cap.
+A move to Spain would reunite Bjerkebo with Robbie Ure. When Sevilla came calling last summer, Ure had just made the move from Uppsala himself. Bjerkebo told Fotbollskanalen the two had spoken about Sevilla’s interest.
 
-On New Year’s Day, Greek outlet PaixeBala picked up a post by Burle Junior linking Bjerkebo with Sevilla and Panathinaikos. Burle Junior also mentioned an unnamed Championship club. The post made no mention of a new bid from Sevilla.
+Bjerkebo stayed and helped Sirius win their first Allsvenskan title. He started all 30 league games, scoring **15 goals** and providing **11 assists** according to Allsvenskan’s official figures.
 
-The other two links are more speculative. Greek outlet Athletiko reported on 29 November that **Panathinaikos had denied both interest and contact** with Bjerkebo or Sirius.
+On 30 November, Álvaro Palomo reported in Estadio Deportivo that Bjerkebo remained on Sevilla’s shortlist, although the club needed room under the salary cap to sign a winger in January.
+
+The links elsewhere are more speculative. In a New Year’s Day post picked up by Greek outlet PaixeBala, Burle Junior also linked Bjerkebo with Panathinaikos and an unnamed Championship club. On 29 November, Athletiko reported that Panathinaikos had denied any interest in Bjerkebo or contact with the player or Sirius.
 
 <a class="report-button" href="/players/isak-bjerkebo/">
     Watch Scouty Pippen's video scouting profile
